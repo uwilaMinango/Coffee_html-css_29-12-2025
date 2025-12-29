@@ -1,0 +1,61 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: hsl(0, 1%, 30%);
+}
+
+h1{
+    color: black;
+    text-align: center;
+    font-size: 3em;
+}
+
+form{
+    background-color: white;
+    max-width: 350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 10px 10px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+}
+
+label{
+    font-size: 2em;
+    font-weight: bold;
+}
+
+input{
+    width: 50%;
+    text-align: center;
+    font-size: 2em;
+    border: 2px solid hsl(0, 9%, 85%);
+    border-radius: 5px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+button{
+    background-color: hsl(300, 33%, 66%);
+    color: white;
+    font-size:1.5em;
+    border:none;
+    border-radius: 15px;
+    padding:10px 15px;
+    cursor: pointer;
+
+}
+
+button:hover{
+    background-color: hsl(300, 33%, 50%);
+}
+
+#total{
+    font-size: 2em;
+}
+
+#total-amount{
+    color: hsl(0, 62%, 77%);
+    font-weight: bold;
+}
