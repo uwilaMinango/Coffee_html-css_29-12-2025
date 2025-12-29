@@ -1,4 +1,5 @@
 /*Importing Google Fonts Poppins*/
+/*How do I add humberger buttons into my code?*/
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet');
 
 /*what is the asteric for?*/
@@ -35,6 +36,7 @@ header .navbar{
 }
 
 .navbar .logo{
+    color:white;
     font-size: 2.1rem;
     font-weight: 600;
 }
@@ -105,3 +107,45 @@ header .navbar{
     background: orange;
 }
 
+/*editing the menu and close icons*/
+#menu-btn{
+    color:white;
+    cursor: pointer;
+}
+
+#close-menu-btn{
+    position: absolute;/*what does this position mean?*/
+    right:20px;
+    top:20px;
+    cursor: pointer;
+}
+
+
+/*making the navbar responive*/
+/*what exactly does this media item do?*/
+@media screen and (max-width: 2000px){
+
+    #close-menu-btn, #menu-btn{
+        display:block;
+    }
+    .navbar .menu-links{
+        position: fixed;
+        left:-260px;
+        top:0;
+        flex-direction: column;
+        width: 260px;
+        height: 100vh;
+        background: white; 
+        padding: 70px 40px 0;
+        transition: left 0.15s ease;
+    }
+
+    /*this was added to show the menu upon clicking that item "the humberger symbol"*/
+    header.show-mobile-menu .navbar .menu-links{
+        left: 0;
+    }
+
+    .navbar a{
+        color: black;
+    }
+}

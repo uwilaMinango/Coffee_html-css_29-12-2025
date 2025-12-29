@@ -21,12 +21,17 @@
                                 <a href="#" class="logo">Coffee<span>.</span></a>
                                 <!--ul.menu.links then tab creats a ul item and menu link-->
                                 <ul class="menu-links">
+                                        <!--notice how btn is use to specify button-->
+                                        <span id="close-menu-btn" class="material-symbols-outlined">X</span><!--find out how to get the correct item-->
                                         <li><a href="#">Home</a></li>
                                         <li><a href="#">Products</a></li>
                                         <li><a href="#">Testimonials</a></li>
                                         <li><a href="#">About us</a></li>
                                         <li><a href="#">Contact us</a></li>
                                 </ul>
+
+                                <!--show hamburger and close icons-->
+                                <span id="menu-btn" class="material-symbols-outlined">=</span><!--find out how to get the correct item-->
                         </nav>
                 </header>
                 <!--What does the section tag do and he focused on this next-->
@@ -41,5 +46,17 @@
                                 <button>Order Now</button>
                         </div>
                 </section>
+
+                <script>
+                        const header = document.querySelector("header");
+                        const menuBtn= document.querySelector("#menu-btn");
+                        const closeMenuBtn= document.querySelector("#close-menu-btn");
+
+
+                        menuBtn.addEventListener("click", ()=>{
+                                //this become true once we click the item."the humberger symbol"
+                                header.classList.toggle("show-mobile-menu")
+                        })
+                </script>
         </body>
 </html>
