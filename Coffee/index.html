@@ -52,10 +52,15 @@
                         const menuBtn= document.querySelector("#menu-btn");
                         const closeMenuBtn= document.querySelector("#close-menu-btn");
 
-
+                        //to open the menu on menu button click
                         menuBtn.addEventListener("click", ()=>{
                                 //this become true once we click the item."the humberger symbol"
                                 header.classList.toggle("show-mobile-menu")
+                        })
+                        //to close the menu on close button click
+                           closeMenuBtn.addEventListener("click", ()=>{
+                                //this become true once we click the item."the humberger symbol"
+                               menuBtn.click();
                         })
                 </script>
         </body>
