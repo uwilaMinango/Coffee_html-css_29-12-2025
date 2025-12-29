@@ -1,0 +1,106 @@
+/*Importing Google Fonts Poppins*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box; /* What does this do? */
+    font-family: 'Poppins', sans-serif;
+}
+
+/*Started with the body and set the background image and size*/
+body{
+   
+    height: 100vh; /*vh means viewport height, so 100vh means 100% of the viewport height*/
+    background: url(images/coffee-hero-bg.jpg); /*this is how to make an image your background*/
+    background-position: center;/*centers the background*/
+    background-size: cover; /*makes sure the image covers the whole screen*/
+}
+
+header{
+    position:fixed; /*makes the header stay at the top when you scroll*/
+    top:0;
+    left:0;
+    width:100%;/*missing the percentage has an effect in the alligment of the navigation items*/
+    padding: 20px;
+}
+
+header .navbar{
+    display:flex;
+    align-items: center;
+    max-width:1200px;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+
+.navbar .logo{
+    font-size: 2.1rem;
+    font-weight: 600;
+}
+
+/*adds effect to the item identified with this name*/
+.navbar .logo span{
+    color: orange;
+}
+
+.navbar .menu-links{
+    display:flex;
+    gap: 40px;
+}
+/*I believe the a means apply styles to all anchor tags within the navbar*/
+.navbar a {
+    color:white;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.navbar a:hover{
+    color: orange;
+}
+
+/*css applied to the section tag*/
+
+.hero-section{
+    height: 100vh;
+    display:flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.hero-section .content{
+    color: white;
+    max-width:1200px;/*why the need for these three lines for this to work?*/
+   width: 100%;
+    margin: 0 auto;
+
+}
+
+.hero-section .content h1{
+    font-size: 3rem;
+    max-width: 600px;
+}
+
+.hero-section .content p{
+    font-weight: 300;
+    margin-top: 15px;
+    max-width: 600px;    
+}
+
+.hero-section .content button{
+    background: white;
+    outline: none;
+    border: none;
+    font-size: 1rem;
+    font-weight: 500;
+    margin-top: 38px;
+    padding: 12px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.hero-section .content button:hover{
+    color:white;
+    background: orange;
+}
+
